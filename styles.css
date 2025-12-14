@@ -21,7 +21,7 @@ body {
 /* Header styles with gradient and shadow */
 header {
     background: linear-gradient(135deg, #141a07, #00c6ff);
-    color: rgb(158, 245, 8);
+    color: rgb(247, 247, 1);
     padding: 20px;
     text-align: center;
     position: sticky;
